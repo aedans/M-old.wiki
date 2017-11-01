@@ -12,3 +12,22 @@ a
 >(cdr "abcde")
 [b, c, d, e]
 ```
+
+There are several primitive operations for creating lists.
+
+`'` creates a literal list
+
+```
+>'(1 2 3)
+[1, 2, 3]
+```
+
+Backtick (`) creates a literal list that can be partially evaluated. `,` evaluates an expression and puts it in the list, and `~` evaluates an expression and adds it to the list.
+
+```
+>`(1 2 ,(+ 1 2))
+[1, 2, 3]
+>`(1 2 ~'(3 4 5))
+[1, 2, 3, 4, 5]
+```
+
