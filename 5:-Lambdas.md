@@ -1,6 +1,6 @@
 # Lambdas
 
-`lambda` is the only form of variable binding in M. All other forms of variable binding are defined as macros, which will be explained later.
+`lambda` is the only form of local binding in M. All other forms of local binding are defined as macros, which will be explained later.
 
 `lambda` takes in two arguments: a list of variable names and an expression. It creates a function that evaluates the expression with the variables bound to their respective arguments.
 
