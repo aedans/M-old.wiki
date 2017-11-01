@@ -4,4 +4,4 @@ Despite being interpreted, dynamic, curried, and stack-safe, it is still very fa
 
 The compiler is almost entirely undocumented, but this wiki contains a tutorial on building, running, and using M.
 
-[Click Here](https://github.com/aedans/M/wiki/1:-Building) to begin
+[Click Here](https://github.com/aedans/M/wiki/1:-Building) to begin.
