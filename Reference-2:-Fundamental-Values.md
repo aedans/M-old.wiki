@@ -12,10 +12,13 @@
 - `|` Takes two arguments, returns true if both arguments are true
 - `&` Takes two arguments, returns true if either argument is true
 - `=` Takes two arguments, returns true if both arguments are equal
-- `+(i/l/f/d)` Takes two arguments, returns their sum. i/l/f/d to specify the return type
-- `-(i/l/f/d)` Takes two arguments, returns their difference. i/l/f/d to specify the return type
-- `*(i/l/f/d)` Takes two arguments, returns their product. i/l/f/d to specify the return type
-- `/(i/l/f/d)` Takes two arguments, returns their quotient. i/l/f/d to specify the return type
+- `+(i/l/f/d)` Takes two arguments, returns their sum. i/l/f/d to specify the input type
+- `-(i/l/f/d)` Takes two arguments, returns their difference. i/l/f/d to specify the input type
+- `*(i/l/f/d)` Takes two arguments, returns their product. i/l/f/d to specify the input type
+- `/(i/l/f/d)` Takes two arguments, returns their quotient. i/l/f/d to specify the input type
+- `%(i/l/f/d)` Takes two arguments, returns their remainder. i/l/f/d to specify the input type
+- `>(i/l/f/d)` Takes two arguments, returns true if the first is greater. i/l/f/d to specify the input type
+- `<(i/l/f/d)` Takes two arguments, returns false if the first is greater. i/l/f/d to specify the input type
 - `macroexpand` Takes an expression as an argument, returns the expression with all macros expanded
 - `read` Takes an input stream, returns the next char in the input stream
 - `write` Takes an output stream and a char, writes the char to the output stream
