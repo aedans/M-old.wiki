@@ -1,6 +1,6 @@
 # Control Flow
 
-Due to M's minimal nature, there is only one form of control flow: `if`. All other forms of control flow are defined as macros, which will be explained later.
+`if` is the only form of control flow in M. All other forms of control flow are defined as macros, which will be explained later.
 
 `if` takes in three arguments: a Boolean and two other arguments. It evaluates the first if the Boolean is true, and the other if the Boolean is false.
 
