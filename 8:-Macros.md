@@ -1,4 +1,4 @@
-# Defmacro
+# Macros
 
 Macros allow modification of code at compile time. `defmacro` is the only way of global binding in M. All other forms of global binding are defined as macros.
 
