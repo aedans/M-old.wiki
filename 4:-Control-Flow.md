@@ -1,8 +1,8 @@
 # Control Flow
 
-Due to M's minimal nature, there is only one way of control flow: `if`. All other forms of control flow are defined as macros, which we will show later.
+Due to M's minimal nature, there is only one form of control flow: `if`. All other forms of control flow are defined as macros, which will be explained later.
 
-If takes in three arguments: a Boolean and two other arguments. It evaluates the first if the Boolean is true, and the other if the Boolean is false.
+`if` takes in three arguments: a Boolean and two other arguments. It evaluates the first if the Boolean is true, and the other if the Boolean is false.
 
 Not passing the third argument evaluates to nil if false.
 
