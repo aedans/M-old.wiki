@@ -4,6 +4,6 @@
 
 `cd M`
 
-`sudo chmod +x ./kobaltw`
+`chmod +x ./kobaltw`
 
 `./kobaltw assemble`
