@@ -1,6 +1,8 @@
 # Lists
 
-Lists in M are linked lists. The `cons` function creates a linked list from an element and a list. `car` returns the first element of the list, and `cdr` returns the rest. `nil` is the empty list, and is the terminator for all lists.
+Lists are one of the fundamental data structures of M. Lists in M are linked lists, either the empty list (`nil`) or an element and another list. All lists are terminated with nil. 
+
+The `cons` function creates a linked list from an element and a list. `car` returns the first element of the list, and `cdr` returns the rest.
 
 ```
 >(cons 1 (cons 2 (cons 3 nil)))
