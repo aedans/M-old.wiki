@@ -4,6 +4,4 @@
 
 `cd M`
 
-`chmod +x ./kobaltw` // Give kobalt executable permissions
-
 `./kobaltw install` // Installs the M jar in ./libs
