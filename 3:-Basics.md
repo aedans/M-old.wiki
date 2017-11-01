@@ -37,3 +37,18 @@ false
 ```
 
 `|` is logical or, `&` is logical and, `!` is logical not. `=` checks if two values are equal.
+
+### Do
+
+Do allows you to combine multiple expressions into one. It always evaluates to the last expression
+
+```
+>(do
+>  1
+>  2)
+2
+>(do
+   (println stdout "Hello, ")
+   (println stdout "world!"))
+Hello, world!
+```
