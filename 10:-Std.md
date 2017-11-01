@@ -4,4 +4,4 @@ M's standard library is very small. There is no collections library, no control 
 
 Currently, the standard library contains the following
 - `ops` Aliases for +, -, etc. and simple operations such as >=
-- `stdio` Functions for reading and writing io
+- `stdio` Functions for simple io
