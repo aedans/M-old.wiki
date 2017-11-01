@@ -6,4 +6,4 @@
 
 `./kobaltw install`
 
-This will create an executable jar named `M.jar` in ./libs
+This will create an executable jar named `M.jar` in `./libs`
