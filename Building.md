@@ -1,9 +1,9 @@
 # Building
 
-`git clone https://github.com/aedans/M.git`
+`git clone https://github.com/aedans/M.git` // Clone the M repo
 
 `cd M`
 
-`chmod +x ./kobaltw`
+`chmod +x ./kobaltw` // Give kobalt executable permissions
 
-`./kobaltw assemble`
+`./kobaltw install` // Installs the M jar in ./libs
