@@ -1,1 +1,1 @@
-Welcome to the M wiki!
+M is a minimal lisp inspired by Scheme and Common Lisp. 
