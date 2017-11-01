@@ -8,4 +8,4 @@ M uses git for distribution and Kobalt as its build system. The following comman
 
 `./kobaltw install`
 
-On Windows, use kobaltw.bat and m.bat instead.
+On Windows, simply use kobaltw.bat instead.
