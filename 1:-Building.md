@@ -1,11 +1,8 @@
 # Building
 
-M uses git for distribution and Kobalt as its build system. The following commands will build and install M in a folder named M.
+M uses git for distribution and Gradle as its build system. The following commands will build M in a folder named M.
 
-`git clone https://github.com/aedans/M.git`
-
-`cd M`
-
-`./kobaltw install`
-
-On Windows, simply use kobaltw.bat instead.
+```bash
+git clone https://github.com/aedans/M.git
+cd M
+gradle fatJar```
